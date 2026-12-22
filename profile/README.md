@@ -1,6 +1,8 @@
+Live now: https://sahaviahq.vercel.app/cinematic
+
 # Sahavia
 
-Complete-package B2B technology services for small and medium businesses — AI automation, websites, chatbots and AI front desks, CRM and management systems, marketing, sales support and consultancy.
+Complete-package B2B technology services for small and growing businesses: automation, websites, chatbots and AI front desks, CRM and management systems, marketing, sales support and consultancy.
 
 - Live site: https://sahaviahq.vercel.app
 - LinkedIn: https://www.linkedin.com/company/sahaviahq
